@@ -1,0 +1,16 @@
+python -m venv venv1
+اسم فایل \Scripts\activate
+pip freeze > requirements.txt
+deactivate
+pip install -r requirements.txt
+ # print(respose.output_text)
+    # print(respose)
+    # print(respose.model_dump_json(indent=4))
+    # print(respose.output)
+    # print("Interviewer:",respose.output_text)
+    # print("\n--- Response Information ---")
+    # print("ID:",respose.id)
+    # print("Model:",respose.model)
+    # print("Status:",respose.status)
+pip install streamlit openai python-dotenv
+streamlit run app.py
